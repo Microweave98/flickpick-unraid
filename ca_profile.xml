@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CommunityApplications>
+  <Profile>Unraid templates maintained by Microweave98. FlickPick helps households and friends choose a movie together with self-hosted Jellyfin or Plex libraries, private family invitations, swipe matching and group polls. Report setup problems or suggest improvements in the repository issue tracker.</Profile>
+  <Icon>https://raw.githubusercontent.com/Microweave98/flickpick-unraid/main/icon.png</Icon>
+  <WebPage>https://github.com/Microweave98/flickpick-unraid</WebPage>
+</CommunityApplications>

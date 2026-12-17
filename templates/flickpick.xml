@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Container version="2">
+  <Name>FlickPick</Name>
+  <Repository>bweaver98/flickpick:latest</Repository>
+  <Registry>https://hub.docker.com/r/bweaver98/flickpick</Registry>
+  <Network>bridge</Network>
+  <MyIP />
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/Microweave98/flickpick-unraid/issues</Support>
+  <Project>https://github.com/Microweave98/flickpick-unraid</Project>
+  <Overview>Find a movie everyone wants to watch. FlickPick is a self-hosted movie-night app for friends and family with swipe matching, group voting, and invitation-only access. Connect Jellyfin or Plex from the browser setup wizard. TMDB discovery and Seerr requests are optional.</Overview>
+  <Description>Host your own private movie nights. Swipe through movies, super-like favorites, match with your household, and resolve indecision with a group poll. Family invitation links create accounts, while temporary guests can join with a session code. Supports Jellyfin and Plex. No separate environment file required for new installs. Complete the setup wizard on a trusted private LAN before enabling remote access. Keep the appdata mapping unchanged during updates.</Description>
+  <Category>MediaApp:Video Tools:Utilities</Category>
+  <WebUI>http://[IP]:[PORT:8080]</WebUI>
+  <Icon>https://raw.githubusercontent.com/Microweave98/flickpick-unraid/main/icon.png</Icon>
+  <TemplateURL>https://raw.githubusercontent.com/Microweave98/flickpick-unraid/main/templates/flickpick.xml</TemplateURL>
+  <ExtraParams />
+  <PostArgs />
+  <CPUset />
+  <Config Name="Web UI Port" Target="8080" Default="8098" Mode="tcp" Description="Local HTTP port for the FlickPick browser interface. Choose an unused host port." Type="Port" Display="always" Required="true" Mask="false">8098</Config>
+  <Config Name="Appdata" Target="/data" Default="/mnt/user/appdata/flickpick/data" Mode="rw" Description="Persistent data: accounts, sessions, connections and credentials. Use a unique, writable host directory and keep it unchanged during updates (container UID 10001)." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/flickpick/data</Config>
+</Container>
